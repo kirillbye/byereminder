@@ -1,0 +1,624 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+		B39F09C68E65444F7CA0D9BB = {
+			isa = "PBXFileReference";
+			path = "ByeReminder/Resources/Assets.xcassets";
+			lastKnownFileType = "folder.assetcatalog";
+			sourceTree = "<group>";
+		};
+		8930DA73070F97EB35A29A7B = {
+			isa = "PBXFileReference";
+			path = "ByeReminder/Resources/Chime.wav";
+			lastKnownFileType = "audio.wav";
+			sourceTree = "<group>";
+		};
+		4F23D5BBA021022ABC62BEDF = {
+			isa = "PBXFileReference";
+			path = "ByeReminder/Resources/Pulse.wav";
+			lastKnownFileType = "audio.wav";
+			sourceTree = "<group>";
+		};
+		6D196DBDAFB81A08F825A138 = {
+			isa = "PBXFileReference";
+			path = "ByeReminder/Resources/Ripple.wav";
+			lastKnownFileType = "audio.wav";
+			sourceTree = "<group>";
+		};
+		EE700A3ED62615D1827BE1EF = {
+			isa = "PBXFileReference";
+			path = "ByeReminder/Localization/ru.lproj/InfoPlist.strings";
+			lastKnownFileType = "text.plist.strings";
+			sourceTree = "<group>";
+			name = "ru";
+		};
+		6E3C6229E3887D0C1AF867A2 = {
+			isa = "PBXFileReference";
+			path = "ByeReminder/Localization/en.lproj/InfoPlist.strings";
+			lastKnownFileType = "text.plist.strings";
+			sourceTree = "<group>";
+			name = "en";
+		};
+		89832BF4CA493217BDB4BD8B = {
+			isa = "PBXVariantGroup";
+			name = "InfoPlist.strings";
+			children = (EE700A3ED62615D1827BE1EF, 6E3C6229E3887D0C1AF867A2, );
+			sourceTree = "<group>";
+		};
+		67C028F57EA17A993A14D407 = {
+			isa = "PBXFileReference";
+			path = "ByeReminder/Localization/ru.lproj/Localizable.strings";
+			lastKnownFileType = "text.plist.strings";
+			sourceTree = "<group>";
+			name = "ru";
+		};
+		5ABA113D37F4ECFB94D0C66F = {
+			isa = "PBXFileReference";
+			path = "ByeReminder/Localization/en.lproj/Localizable.strings";
+			lastKnownFileType = "text.plist.strings";
+			sourceTree = "<group>";
+			name = "en";
+		};
+		535E07509D3851C3F3447DA4 = {
+			isa = "PBXVariantGroup";
+			name = "Localizable.strings";
+			children = (67C028F57EA17A993A14D407, 5ABA113D37F4ECFB94D0C66F, );
+			sourceTree = "<group>";
+		};
+		EE7E35918847BCE949224CC8 = {
+			isa = "PBXFileReference";
+			path = "ByeReminder/Info.plist";
+			lastKnownFileType = "text.plist.xml";
+			sourceTree = "<group>";
+		};
+		73733DB8669C1B00D016D5BC = {
+			isa = "PBXFileReference";
+			path = "ByeReminder/App/ByeReminderApp.swift";
+			lastKnownFileType = "sourcecode.swift";
+			sourceTree = "<group>";
+		};
+		CF336514AE7381BC01BB01F7 = {
+			isa = "PBXFileReference";
+			path = "ByeReminder/App/CreateReminderIntent.swift";
+			lastKnownFileType = "sourcecode.swift";
+			sourceTree = "<group>";
+		};
+		083D4049CAE18D9BBE3D7988 = {
+			isa = "PBXFileReference";
+			path = "ByeReminder/Components/Controls.swift";
+			lastKnownFileType = "sourcecode.swift";
+			sourceTree = "<group>";
+		};
+		D12242733399CE4ADCF8B59E = {
+			isa = "PBXFileReference";
+			path = "ByeReminder/Localization/Strings.swift";
+			lastKnownFileType = "sourcecode.swift";
+			sourceTree = "<group>";
+		};
+		DAAC755D9D4D8A13EEC079C0 = {
+			isa = "PBXFileReference";
+			path = "ByeReminder/Models/Domain.swift";
+			lastKnownFileType = "sourcecode.swift";
+			sourceTree = "<group>";
+		};
+		9497EA2C980CC3BB7DC1ABB5 = {
+			isa = "PBXFileReference";
+			path = "ByeReminder/Notifications/NotificationManager.swift";
+			lastKnownFileType = "sourcecode.swift";
+			sourceTree = "<group>";
+		};
+		1EF2BC4526161AB913B4E7B7 = {
+			isa = "PBXFileReference";
+			path = "ByeReminder/Notifications/Planner.swift";
+			lastKnownFileType = "sourcecode.swift";
+			sourceTree = "<group>";
+		};
+		CBEC779CD570ED36139FF1BC = {
+			isa = "PBXFileReference";
+			path = "ByeReminder/Persistence/PersistenceManager.swift";
+			lastKnownFileType = "sourcecode.swift";
+			sourceTree = "<group>";
+		};
+		3409D349078536411099D883 = {
+			isa = "PBXFileReference";
+			path = "ByeReminder/Recurrence/RecurrenceEngine.swift";
+			lastKnownFileType = "sourcecode.swift";
+			sourceTree = "<group>";
+		};
+		905DF2D2F70F74F3BE9984C7 = {
+			isa = "PBXFileReference";
+			path = "ByeReminder/Services/SoundManager.swift";
+			lastKnownFileType = "sourcecode.swift";
+			sourceTree = "<group>";
+		};
+		839089DB743C466840812AB8 = {
+			isa = "PBXFileReference";
+			path = "ByeReminder/ViewModels/ReminderManager.swift";
+			lastKnownFileType = "sourcecode.swift";
+			sourceTree = "<group>";
+		};
+		628BADA6CFB4A84419871D2A = {
+			isa = "PBXFileReference";
+			path = "ByeReminder/Views/CalendarView.swift";
+			lastKnownFileType = "sourcecode.swift";
+			sourceTree = "<group>";
+		};
+		FEBE2DB896EF3898EBEFF2D4 = {
+			isa = "PBXFileReference";
+			path = "ByeReminder/Views/Home.swift";
+			lastKnownFileType = "sourcecode.swift";
+			sourceTree = "<group>";
+		};
+		2E68DCBEAB67D8864A1C6035 = {
+			isa = "PBXFileReference";
+			path = "ByeReminder/Views/MoreView.swift";
+			lastKnownFileType = "sourcecode.swift";
+			sourceTree = "<group>";
+		};
+		19E1929814317C700105FFE7 = {
+			isa = "PBXFileReference";
+			path = "ByeReminder/Views/SettingsView.swift";
+			lastKnownFileType = "sourcecode.swift";
+			sourceTree = "<group>";
+		};
+		24B81A628C97EDA2AF971159 = {
+			isa = "PBXFileReference";
+			path = "ByeReminder/Views/TaskEditor.swift";
+			lastKnownFileType = "sourcecode.swift";
+			sourceTree = "<group>";
+		};
+		F3D0306E801109B0D187FFC0 = {
+			isa = "PBXFileReference";
+			path = "ByeReminder/Views/TaskList.swift";
+			lastKnownFileType = "sourcecode.swift";
+			sourceTree = "<group>";
+		};
+		D6E4E58F1A77846A3A902997 = {
+			isa = "PBXGroup";
+			name = "ByeReminder";
+			children = (73733DB8669C1B00D016D5BC, CF336514AE7381BC01BB01F7, 083D4049CAE18D9BBE3D7988, D12242733399CE4ADCF8B59E, DAAC755D9D4D8A13EEC079C0, 9497EA2C980CC3BB7DC1ABB5, 1EF2BC4526161AB913B4E7B7, CBEC779CD570ED36139FF1BC, 3409D349078536411099D883, 905DF2D2F70F74F3BE9984C7, 839089DB743C466840812AB8, 628BADA6CFB4A84419871D2A, FEBE2DB896EF3898EBEFF2D4, 2E68DCBEAB67D8864A1C6035, 19E1929814317C700105FFE7, 24B81A628C97EDA2AF971159, F3D0306E801109B0D187FFC0, B39F09C68E65444F7CA0D9BB, 8930DA73070F97EB35A29A7B, 4F23D5BBA021022ABC62BEDF, 6D196DBDAFB81A08F825A138, 89832BF4CA493217BDB4BD8B, 535E07509D3851C3F3447DA4, );
+			sourceTree = "<group>";
+		};
+		0ECD90E0C40D00A7DA9F484D = {
+			isa = "PBXFileReference";
+			path = "ByeReminder.app";
+			explicitFileType = "wrapper.application";
+			sourceTree = "BUILT_PRODUCTS_DIR";
+			includeInIndex = 0;
+		};
+		F99F4767B7FEEB856ED53FA7 = {
+			isa = "PBXBuildFile";
+			fileRef = 73733DB8669C1B00D016D5BC;
+		};
+		94C30FCA525DCD36D577F673 = {
+			isa = "PBXBuildFile";
+			fileRef = CF336514AE7381BC01BB01F7;
+		};
+		46F9F3BD2DBBB1D2D8618551 = {
+			isa = "PBXBuildFile";
+			fileRef = 083D4049CAE18D9BBE3D7988;
+		};
+		D9F4FCE92EC0A2D1516EE028 = {
+			isa = "PBXBuildFile";
+			fileRef = D12242733399CE4ADCF8B59E;
+		};
+		745D0005FB0E507C139A61E4 = {
+			isa = "PBXBuildFile";
+			fileRef = DAAC755D9D4D8A13EEC079C0;
+		};
+		DC235430682DEBB085DB51E5 = {
+			isa = "PBXBuildFile";
+			fileRef = 9497EA2C980CC3BB7DC1ABB5;
+		};
+		79122CBD9A1E2646A5C81878 = {
+			isa = "PBXBuildFile";
+			fileRef = 1EF2BC4526161AB913B4E7B7;
+		};
+		403CCC0CE2ABCD8CA08AF5AB = {
+			isa = "PBXBuildFile";
+			fileRef = CBEC779CD570ED36139FF1BC;
+		};
+		52AA903C6F00A1B1CFD21446 = {
+			isa = "PBXBuildFile";
+			fileRef = 3409D349078536411099D883;
+		};
+		50075135F248A329FCA38D78 = {
+			isa = "PBXBuildFile";
+			fileRef = 905DF2D2F70F74F3BE9984C7;
+		};
+		0CC389FDD91EEB8C70FB21C0 = {
+			isa = "PBXBuildFile";
+			fileRef = 839089DB743C466840812AB8;
+		};
+		4EAB8FCD169B051730C2375F = {
+			isa = "PBXBuildFile";
+			fileRef = 628BADA6CFB4A84419871D2A;
+		};
+		03C11406802B230749730AD4 = {
+			isa = "PBXBuildFile";
+			fileRef = FEBE2DB896EF3898EBEFF2D4;
+		};
+		0D636433FBE97E38AA2BFE43 = {
+			isa = "PBXBuildFile";
+			fileRef = 2E68DCBEAB67D8864A1C6035;
+		};
+		3374A76E323289C3A9A8D7A9 = {
+			isa = "PBXBuildFile";
+			fileRef = 19E1929814317C700105FFE7;
+		};
+		19C0C75BFFD2C369940ECD73 = {
+			isa = "PBXBuildFile";
+			fileRef = 24B81A628C97EDA2AF971159;
+		};
+		E84A617E8B40FA3244BAA074 = {
+			isa = "PBXBuildFile";
+			fileRef = F3D0306E801109B0D187FFC0;
+		};
+		11321629C6D55994413C47E5 = {
+			isa = "PBXSourcesBuildPhase";
+			files = (F99F4767B7FEEB856ED53FA7, 94C30FCA525DCD36D577F673, 46F9F3BD2DBBB1D2D8618551, D9F4FCE92EC0A2D1516EE028, 745D0005FB0E507C139A61E4, DC235430682DEBB085DB51E5, 79122CBD9A1E2646A5C81878, 403CCC0CE2ABCD8CA08AF5AB, 52AA903C6F00A1B1CFD21446, 50075135F248A329FCA38D78, 0CC389FDD91EEB8C70FB21C0, 4EAB8FCD169B051730C2375F, 03C11406802B230749730AD4, 0D636433FBE97E38AA2BFE43, 3374A76E323289C3A9A8D7A9, 19C0C75BFFD2C369940ECD73, E84A617E8B40FA3244BAA074, );
+			buildActionMask = 2147483647;
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2EFB46EC9E78B8CBC432236B = {
+			isa = "PBXFrameworksBuildPhase";
+			files = ();
+			buildActionMask = 2147483647;
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		59E282B14CD78344EF19B7A0 = {
+			isa = "PBXBuildFile";
+			fileRef = B39F09C68E65444F7CA0D9BB;
+		};
+		FEC08B2D3CC6053A50884A70 = {
+			isa = "PBXBuildFile";
+			fileRef = 8930DA73070F97EB35A29A7B;
+		};
+		F398C86052F3F51708C0FAEA = {
+			isa = "PBXBuildFile";
+			fileRef = 4F23D5BBA021022ABC62BEDF;
+		};
+		CBFF47C41CDB3CF59D480312 = {
+			isa = "PBXBuildFile";
+			fileRef = 6D196DBDAFB81A08F825A138;
+		};
+		CC1C15407D07C9C9AFB1AF28 = {
+			isa = "PBXBuildFile";
+			fileRef = 89832BF4CA493217BDB4BD8B;
+		};
+		94E9358AC81A1E3D2FEC88F9 = {
+			isa = "PBXBuildFile";
+			fileRef = 535E07509D3851C3F3447DA4;
+		};
+		4D7873A6F94F9E125FD7C7E4 = {
+			isa = "PBXResourcesBuildPhase";
+			files = (59E282B14CD78344EF19B7A0, FEC08B2D3CC6053A50884A70, F398C86052F3F51708C0FAEA, CBFF47C41CDB3CF59D480312, CC1C15407D07C9C9AFB1AF28, 94E9358AC81A1E3D2FEC88F9, );
+			buildActionMask = 2147483647;
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B2D28C393D0F954FE1106D63 = {
+			isa = "XCBuildConfiguration";
+			name = "Debug";
+			buildSettings = {
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.byereminder.app";
+				TARGETED_DEVICE_FAMILY = "1";
+				SWIFT_VERSION = "5.0";
+				MARKETING_VERSION = "1.0.0";
+				CURRENT_PROJECT_VERSION = "1";
+				GENERATE_INFOPLIST_FILE = "NO";
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@loader_path/Frameworks", );
+				INFOPLIST_FILE = "ByeReminder/Info.plist";
+				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon";
+			};
+		};
+		A2700FD4EAEF266EB125BF41 = {
+			isa = "XCBuildConfiguration";
+			name = "Release";
+			buildSettings = {
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.byereminder.app";
+				TARGETED_DEVICE_FAMILY = "1";
+				SWIFT_VERSION = "5.0";
+				MARKETING_VERSION = "1.0.0";
+				CURRENT_PROJECT_VERSION = "1";
+				GENERATE_INFOPLIST_FILE = "NO";
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@loader_path/Frameworks", );
+				INFOPLIST_FILE = "ByeReminder/Info.plist";
+				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon";
+			};
+		};
+		09A5E4AB0A0E298BA80B4BCF = {
+			isa = "XCConfigurationList";
+			buildConfigurations = (B2D28C393D0F954FE1106D63, A2700FD4EAEF266EB125BF41, );
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release";
+		};
+		6E2B671A28C4667E46A31505 = {
+			isa = "PBXNativeTarget";
+			name = "ByeReminder";
+			buildConfigurationList = 09A5E4AB0A0E298BA80B4BCF;
+			buildPhases = (11321629C6D55994413C47E5, 2EFB46EC9E78B8CBC432236B, 4D7873A6F94F9E125FD7C7E4, );
+			buildRules = ();
+			dependencies = ();
+			productName = "ByeReminder";
+			productReference = 0ECD90E0C40D00A7DA9F484D;
+			productType = "com.apple.product-type.application";
+		};
+		F086CFC9D75499E48279B6A1 = {
+			isa = "PBXFileReference";
+			path = "Tests/ByeReminderTests.swift";
+			lastKnownFileType = "sourcecode.swift";
+			sourceTree = "<group>";
+		};
+		03672E6AA4B88073C2E062FB = {
+			isa = "PBXGroup";
+			name = "ByeReminderTests";
+			children = (F086CFC9D75499E48279B6A1, );
+			sourceTree = "<group>";
+		};
+		831E74CD6D4D848405C8C82D = {
+			isa = "PBXFileReference";
+			path = "ByeReminderTests.xctest";
+			explicitFileType = "wrapper.cfbundle";
+			sourceTree = "BUILT_PRODUCTS_DIR";
+			includeInIndex = 0;
+		};
+		AAAE9CC84FE3B560BC53E6BA = {
+			isa = "PBXContainerItemProxy";
+			containerPortal = 244210E48437B6556980A702;
+			proxyType = 1;
+			remoteGlobalIDString = 6E2B671A28C4667E46A31505;
+			remoteInfo = "ByeReminder";
+		};
+		AB9ED866FE0DFF2A632C32B1 = {
+			isa = "PBXTargetDependency";
+			target = 6E2B671A28C4667E46A31505;
+			targetProxy = AAAE9CC84FE3B560BC53E6BA;
+		};
+		A21203C6AD223FA37FB259C7 = {
+			isa = "PBXBuildFile";
+			fileRef = F086CFC9D75499E48279B6A1;
+		};
+		4CF9B45DF0E9BBDEEE296277 = {
+			isa = "PBXSourcesBuildPhase";
+			files = (A21203C6AD223FA37FB259C7, );
+			buildActionMask = 2147483647;
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8CB113A5C52C9D56E9766530 = {
+			isa = "PBXFrameworksBuildPhase";
+			files = ();
+			buildActionMask = 2147483647;
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		58116AFF8118AD5CC02CBE33 = {
+			isa = "PBXResourcesBuildPhase";
+			files = ();
+			buildActionMask = 2147483647;
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BBEBF70A30CDCBC4849243D9 = {
+			isa = "XCBuildConfiguration";
+			name = "Debug";
+			buildSettings = {
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.byereminder.app.tests";
+				TARGETED_DEVICE_FAMILY = "1";
+				SWIFT_VERSION = "5.0";
+				MARKETING_VERSION = "1.0.0";
+				CURRENT_PROJECT_VERSION = "1";
+				GENERATE_INFOPLIST_FILE = "YES";
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@loader_path/Frameworks", );
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ByeReminder.app/ByeReminder";
+				BUNDLE_LOADER = "$(TEST_HOST)";
+			};
+		};
+		B934EC3A76E77ACA040A5D98 = {
+			isa = "XCBuildConfiguration";
+			name = "Release";
+			buildSettings = {
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.byereminder.app.tests";
+				TARGETED_DEVICE_FAMILY = "1";
+				SWIFT_VERSION = "5.0";
+				MARKETING_VERSION = "1.0.0";
+				CURRENT_PROJECT_VERSION = "1";
+				GENERATE_INFOPLIST_FILE = "YES";
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@loader_path/Frameworks", );
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ByeReminder.app/ByeReminder";
+				BUNDLE_LOADER = "$(TEST_HOST)";
+			};
+		};
+		57682DF341C1A74D3BA99C7B = {
+			isa = "XCConfigurationList";
+			buildConfigurations = (BBEBF70A30CDCBC4849243D9, B934EC3A76E77ACA040A5D98, );
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release";
+		};
+		99DE8F873F4DF1D98F437164 = {
+			isa = "PBXNativeTarget";
+			name = "ByeReminderTests";
+			buildConfigurationList = 57682DF341C1A74D3BA99C7B;
+			buildPhases = (4CF9B45DF0E9BBDEEE296277, 8CB113A5C52C9D56E9766530, 58116AFF8118AD5CC02CBE33, );
+			buildRules = ();
+			dependencies = (AB9ED866FE0DFF2A632C32B1, );
+			productName = "ByeReminderTests";
+			productReference = 831E74CD6D4D848405C8C82D;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		D5EA9095F737DDBAC07A3F8D = {
+			isa = "PBXFileReference";
+			path = "UITests/ScreenTests.swift";
+			lastKnownFileType = "sourcecode.swift";
+			sourceTree = "<group>";
+		};
+		651EC3EE394D2CC09423E92C = {
+			isa = "PBXGroup";
+			name = "ByeReminderUITests";
+			children = (D5EA9095F737DDBAC07A3F8D, );
+			sourceTree = "<group>";
+		};
+		BE6F41F42CC02A2D1DDB9ACB = {
+			isa = "PBXFileReference";
+			path = "ByeReminderUITests.xctest";
+			explicitFileType = "wrapper.cfbundle";
+			sourceTree = "BUILT_PRODUCTS_DIR";
+			includeInIndex = 0;
+		};
+		695200586131CD40182227F5 = {
+			isa = "PBXContainerItemProxy";
+			containerPortal = 244210E48437B6556980A702;
+			proxyType = 1;
+			remoteGlobalIDString = 6E2B671A28C4667E46A31505;
+			remoteInfo = "ByeReminder";
+		};
+		3ED270CFD2B47CA9C255B74C = {
+			isa = "PBXTargetDependency";
+			target = 6E2B671A28C4667E46A31505;
+			targetProxy = 695200586131CD40182227F5;
+		};
+		ABCFBADAB5DF3410107BC690 = {
+			isa = "PBXBuildFile";
+			fileRef = D5EA9095F737DDBAC07A3F8D;
+		};
+		6C7436EE769FE943A3209B2E = {
+			isa = "PBXSourcesBuildPhase";
+			files = (ABCFBADAB5DF3410107BC690, );
+			buildActionMask = 2147483647;
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		16DBBC3C93289250CE41C342 = {
+			isa = "PBXFrameworksBuildPhase";
+			files = ();
+			buildActionMask = 2147483647;
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		642DD6AF8B7010534CADF2D8 = {
+			isa = "PBXResourcesBuildPhase";
+			files = ();
+			buildActionMask = 2147483647;
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ECC9B6617612B66705F8ACE5 = {
+			isa = "XCBuildConfiguration";
+			name = "Debug";
+			buildSettings = {
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.byereminder.app.uitests";
+				TARGETED_DEVICE_FAMILY = "1";
+				SWIFT_VERSION = "5.0";
+				MARKETING_VERSION = "1.0.0";
+				CURRENT_PROJECT_VERSION = "1";
+				GENERATE_INFOPLIST_FILE = "YES";
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@loader_path/Frameworks", );
+				TEST_TARGET_NAME = "ByeReminder";
+			};
+		};
+		44713CDF63F5E7C18645A83A = {
+			isa = "XCBuildConfiguration";
+			name = "Release";
+			buildSettings = {
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.byereminder.app.uitests";
+				TARGETED_DEVICE_FAMILY = "1";
+				SWIFT_VERSION = "5.0";
+				MARKETING_VERSION = "1.0.0";
+				CURRENT_PROJECT_VERSION = "1";
+				GENERATE_INFOPLIST_FILE = "YES";
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@loader_path/Frameworks", );
+				TEST_TARGET_NAME = "ByeReminder";
+			};
+		};
+		B6C845A5AE3E66244EED2A1A = {
+			isa = "XCConfigurationList";
+			buildConfigurations = (ECC9B6617612B66705F8ACE5, 44713CDF63F5E7C18645A83A, );
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release";
+		};
+		A2311012C010670182C5A977 = {
+			isa = "PBXNativeTarget";
+			name = "ByeReminderUITests";
+			buildConfigurationList = B6C845A5AE3E66244EED2A1A;
+			buildPhases = (6C7436EE769FE943A3209B2E, 16DBBC3C93289250CE41C342, 642DD6AF8B7010534CADF2D8, );
+			buildRules = ();
+			dependencies = (3ED270CFD2B47CA9C255B74C, );
+			productName = "ByeReminderUITests";
+			productReference = BE6F41F42CC02A2D1DDB9ACB;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		0A3E27B8CA818264D75C8D81 = {
+			isa = "PBXGroup";
+			name = "Products";
+			children = (0ECD90E0C40D00A7DA9F484D, 831E74CD6D4D848405C8C82D, BE6F41F42CC02A2D1DDB9ACB, );
+			sourceTree = "<group>";
+		};
+		0D6E4079E36703EBD37C0072 = {
+			isa = "PBXGroup";
+			children = (EE7E35918847BCE949224CC8, D6E4E58F1A77846A3A902997, 03672E6AA4B88073C2E062FB, 651EC3EE394D2CC09423E92C, 0A3E27B8CA818264D75C8D81, );
+			sourceTree = "<group>";
+		};
+		73EBF6644258C120893E685D = {
+			isa = "XCBuildConfiguration";
+			name = "Debug";
+			buildSettings = {
+				SDKROOT = "iphoneos";
+				IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+				CLANG_ENABLE_MODULES = "YES";
+				CLANG_ENABLE_OBJC_ARC = "YES";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = "NO";
+				SWIFT_STRICT_CONCURRENCY = "minimal";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				ENABLE_TESTABILITY = "YES";
+				DEBUG_INFORMATION_FORMAT = "dwarf";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG";
+			};
+		};
+		0B0C687DF8B6B8DC790B519C = {
+			isa = "XCBuildConfiguration";
+			name = "Release";
+			buildSettings = {
+				SDKROOT = "iphoneos";
+				IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+				CLANG_ENABLE_MODULES = "YES";
+				CLANG_ENABLE_OBJC_ARC = "YES";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = "NO";
+				SWIFT_STRICT_CONCURRENCY = "minimal";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				ENABLE_TESTABILITY = "NO";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "";
+			};
+		};
+		76F8DEC3DFE0BDB465198890 = {
+			isa = "XCConfigurationList";
+			buildConfigurations = (73EBF6644258C120893E685D, 0B0C687DF8B6B8DC790B519C, );
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release";
+		};
+		244210E48437B6556980A702 = {
+			isa = "PBXProject";
+			attributes = {
+				LastUpgradeCheck = "2600";
+				BuildIndependentTargetsInParallel = "YES";
+			};
+			buildConfigurationList = 76F8DEC3DFE0BDB465198890;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "en";
+			hasScannedForEncodings = 0;
+			knownRegions = ("en", "ru", "Base", );
+			mainGroup = 0D6E4079E36703EBD37C0072;
+			productRefGroup = 0A3E27B8CA818264D75C8D81;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (6E2B671A28C4667E46A31505, 99DE8F873F4DF1D98F437164, A2311012C010670182C5A977, );
+		};
+	};
+	rootObject = 244210E48437B6556980A702;
+}
