@@ -13,7 +13,7 @@ test ! -f "$app/embedded.mobileprovision"
 test ! -d "$app/PlugIns"
 test "$(plutil -extract CFBundleIdentifier raw "$app/Info.plist")" = com.byereminder.app
 test "$(plutil -extract CFBundleVersion raw "$app/Info.plist")" = "$GITHUB_RUN_NUMBER"
-lipo -verify_arch arm64 "$app/ByeReminder"
+lipo Payload/ByeReminder.app/ByeReminder -verify_arch arm64
 ditto -c -k --keepParent --norsrc Payload ByeReminder.ipa
 unzip -tq ByeReminder.ipa
 python3 ../scripts/check_ipa.py ByeReminder.ipa
