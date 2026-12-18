@@ -1,0 +1,83 @@
+name: Build Bye Reminder
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['.github/workflows/build.yml']
+  workflow_dispatch:
+  release:
+    types: [published]
+permissions:
+  contents: read
+jobs:
+  sources:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    outputs:
+      revision: ${{ steps.source.outputs.revision }}
+    steps:
+      - uses: actions/checkout@v6
+      - id: source
+        run: |
+          set -euo pipefail
+          if [[ ! -f ByeReminder/Info.plist && -f ByeReminder.zip && $GITHUB_REF == refs/heads/main ]]; then
+            echo '29dcd820005a5bce1422217713ad18512264642ab2cda993220a830de5880f64  ByeReminder.zip' | sha256sum -c -
+            unzip -n ByeReminder.zip -x '.github/*'
+            git add ByeReminder ByeReminder.xcodeproj scripts Tests UITests *.md LICENSE .gitattributes .gitignore
+            git rm ByeReminder.zip
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Import verified iPhone project sources'
+            git push origin HEAD:main
+          fi
+          echo "revision=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+  build:
+    needs: sources
+    runs-on: macos-26
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ needs.sources.outputs.revision }}
+          persist-credentials: false
+      - name: Select Xcode 26
+        run: echo "DEVELOPER_DIR=$(python3 scripts/select_xcode.py)" >> "$GITHUB_ENV"
+      - name: Validate source tree
+        run: |
+          python3 scripts/check.py
+          plutil -lint ByeReminder/Info.plist ByeReminder.xcodeproj/project.pbxproj
+          xcodebuild -version
+      - name: Test
+        run: |
+          set -euo pipefail
+          device=$(xcrun simctl list devices available -j | python3 scripts/simulator.py)
+          xcodebuild test -scheme ByeReminder -project ByeReminder.xcodeproj -destination "platform=iOS Simulator,id=$device" -parallel-testing-enabled NO -derivedDataPath build/sim -resultBundlePath Tests.xcresult | tee test.log
+      - run: bash scripts/package.sh
+      - uses: actions/upload-artifact@v7
+        with:
+          name: ByeReminder-IPA
+          path: build/ByeReminder.ipa
+          if-no-files-found: error
+      - if: always()
+        run: xcrun xcresulttool export attachments --path Tests.xcresult --output-path Screens || true
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: Test-results
+          path: |
+            test.log
+            build/release.log
+            Tests.xcresult
+            Screens
+  release:
+    if: github.event_name == 'release'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: ByeReminder-IPA
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.event.release.tag_name }}
+        run: gh release upload "$TAG" ByeReminder.ipa --repo "$GITHUB_REPOSITORY" --clobber
